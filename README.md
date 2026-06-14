@@ -41,5 +41,3 @@ I go by **BeYonD** online, and as my username says: **beyonddoeswork**. I'm a pa
 
 * 🐙 **GitHub:** [@beyonddoeswork](https://github.com/beyonddoeswork)
 * 💬 Ask me about HTML, CSS, or JavaScript—I'm always down to talk code and learn more about it!
-
-⚡ *Fun fact: "beyonddoeswork" isn't just a username, it's a commitment to the grind!*
