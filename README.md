@@ -81,12 +81,12 @@ The project involved taking an idea from concept to a working product while hand
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=beyonddoeswork&show_icons=true&hide_border=true&rank_icon=github&cache_seconds=86400" height="170" alt="Parth's GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=beyonddoeswork&hide_border=true&cache=86400" height="170" alt="Parth's GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=beyonddoeswork&layout=compact&hide_border=true&cache_seconds=86400" height="170" alt="Parth's Top Languages" />
+  <a href="https://github.com/beyonddoeswork">
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=beyonddoeswork&show_icons=true&hide_border=true&rank_icon=github&cache_seconds=86400" alt="Parth's GitHub Stats" />
+  </a>
+  <a href="https://github.com/beyonddoeswork">
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=beyonddoeswork&layout=compact&langs_count=8&hide_border=true&cache_seconds=86400" alt="Parth's Top Languages" />
+  </a>
 </p>
 
 ---
