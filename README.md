@@ -1,4 +1,4 @@
-# Hey, I'm Parth 👋
+# Hey, I'm Parth (beyonddoeswork)👋
 
 ### Developer • Builder • Problem Solver
 
@@ -20,7 +20,7 @@ I enjoy working across the stack, learning by building, and figuring out how dif
 - JavaScript
 - Git & GitHub
 
-🔗 **[View QuickNav →](https://github.com/beyonddoeswork)**
+🔗 **[View QuickNav →](https://github.com/beyonddoeswork/quicknav)**
 
 ---
 
@@ -40,13 +40,7 @@ The project involved taking an idea from concept to a working product while hand
 - Debugging and testing
 - Team collaboration
 
-**Team:**
-- Parikshit Jahngid
-- Netra Jaitly
-- Siddharth Singh
-- Maanya Goswami
-
-🔗 **[View OpenRoom →](https://github.com/beyonddoeswork)**
+🔗 **[View OpenRoom →](https://github.com/beyonddoeswork/openroom-bmu)**
 
 ---
 
